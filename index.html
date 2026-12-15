@@ -146,6 +146,14 @@
     .cta .kicker{color:#c6eee6}.cta .btn-primary:hover{background:#d7f0e9}
     @media(max-width:750px){.hero-grid{grid-template-columns:1fr}.hero h1{max-width:none}.visual-card{max-width:590px}}
     @media(max-width:520px){.hero h1{font-size:clamp(41px,10.5vw,56px)}.logo svg{width:20px;height:20px}.dental-diagram{height:184px}.dental-services li{font-size:.77rem;padding:6px}}
+  
+    .nav-tools{display:flex;align-items:center;gap:12px;flex:none}
+    .language-switch{display:flex;gap:2px;align-items:center;padding:3px;border:1px solid var(--line);border-radius:8px;background:#f4faf9}
+    .language-switch button{cursor:pointer;min-width:32px;min-height:34px;padding:4px 5px;border:0;border-radius:5px;font:800 .73rem/1 Inter,system-ui,sans-serif;color:var(--text);background:transparent}
+    .language-switch button[aria-pressed="true"]{background:var(--blue);color:#fff}
+    .language-switch button:not([aria-pressed="true"]):hover{background:#e2f2ef}
+    @media(max-width:1050px){.nav-links{display:none}}
+    @media(max-width:580px){.nav-tools>.btn{display:none}.nav-tools{gap:0}.language-switch button{min-width:34px;min-height:37px}.hero h1{max-width:none}}
   </style>
 </head>
 <body>
@@ -153,7 +161,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 7c-4 0-5-3-9-2-6 2-5 8-3 13 1 3 2 9 5 9 2 0 2-4 3-7 1-3 2-4 4-4s3 1 4 4c1 3 1 7 3 7 3 0 4-6 5-9 2-5 3-11-3-13-4-1-5 2-9 2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span>DentalTrip Serbia</span></a>
       <div class="nav-links"><a href="#proc">Jak to funguje</a><a href="#sluzby">Služby</a><a href="#balicky">Balíčky</a><a href="#srbsko">Srbsko</a><a href="#faq">FAQ</a></div>
-      <a class="btn btn-primary" href="#kontakt">Nezávazná poptávka</a>
+      <div class="nav-tools"><div class="language-switch" role="group" aria-label="Jazyk"><button type="button" data-language="cs" lang="cs" aria-label="Čeština" aria-pressed="true">CZ</button><button type="button" data-language="sr" lang="sr" aria-label="Srpski" aria-pressed="false">SR</button><button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div><a class="btn btn-primary" href="#kontakt">Nezávazná poptávka</a></div>
     </div>
   </nav>
   <main id="top">
@@ -184,5 +192,6 @@
     <section id="kontakt"><div class="container"><div class="cta"><div><div class="kicker">Nezávazně</div><h2>Pošlete poptávku a udělejte první krok k návratu svého úsměvu.</h2><p>Popište problém, přiložte fotografie zubů a napište, odkud chcete cestovat. Ozveme se s orientačním plánem, cenou a možným termínem.</p></div><div class="contact-box"><div class="contact-line"><small>WhatsApp / Telefon</small>+420 722 080 268</div><div class="contact-line"><small>E-mail</small>Marjan.posao@gmail.com</div><a class="btn btn-primary" href="https://wa.me/420722080268" target="_blank" rel="noopener">Napsat na WhatsApp</a><a class="btn btn-ghost" href="mailto:Marjan.posao@gmail.com?subject=Poptávka%20DentalTrip%20Serbia">Poslat e-mail</a></div></div></div></section>
   </main>
   <footer><div class="container footer-inner"><div>© 2026 DentalTrip Serbia. Všechna práva vyhrazena.</div><div class="disclaimer">Upozornění: Web neslouží jako lékařské doporučení. Finální diagnózu, cenu a rozsah ošetření určuje pouze kvalifikovaný zubní lékař po osobním vyšetření. Uvedené ceny a srovnání jsou orientační marketingové příklady. Skutečná cena se stanovuje individuálně po posouzení konkrétního případu.</div></div></footer>
+  <script src="dental-languages.js?v=1" defer></script>
 </body>
 </html>
